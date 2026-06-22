@@ -1,0 +1,8 @@
+{
+  "name": "Remix: SMS Editor",
+  "description": "A feature-rich Material 3 Android SMS client and codebase builder featuring message editing, timestamp overriding, notes, archiving, and robust backups.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
